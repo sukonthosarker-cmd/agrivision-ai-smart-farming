@@ -1,0 +1,10 @@
+{
+  "rules": {
+    "devices": {
+      "$kitId": {
+        ".read": "auth != null && (data.child('meta/ownerUid').val() == auth.uid || !data.child('meta/paired').val())",
+        ".write": "auth != null && (data.child('meta/ownerUid').val() == auth.uid || !data.child('meta/paired').val())"
+      }
+    }
+  }
+}

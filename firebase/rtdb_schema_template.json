@@ -1,0 +1,66 @@
+{
+  "devices": {
+    "AGRI-1001": {
+      "meta": {
+        "board": "ESP32",
+        "ownerUid": "",
+        "pairingPin": "0000",
+        "paired": false,
+        "online": false,
+        "lastSeen": 0
+      },
+      "telemetry": {
+        "soilRawAdc": 0,
+        "soilMoisture": 0,
+        "airTemp": 0.0,
+        "humidity": 0.0,
+        "soilTemp": 0.0,
+        "lux": 0,
+        "rainDetected": false,
+        "pumpState": false,
+        "dryRunAlert": false,
+        "pumpRunSeconds": 0,
+        "estimatedWaterLiters": 0.0
+      },
+      "control": {
+        "mode": "AUTO",
+        "manualPump": false,
+        "threshold": 42,
+        "hysteresis": 5,
+        "forecastRainHold": false,
+        "clearDryRun": false
+      }
+    },
+    "AGRI-1002": {
+      "meta": {
+        "board": "ESP32-S3-N16R8",
+        "ownerUid": "",
+        "pairingPin": "0000",
+        "paired": false,
+        "online": false,
+        "lastSeen": 0
+      },
+      "telemetry": {
+        "soilRawAdc": 0,
+        "soilMoisture": 0,
+        "airTemp": 0.0,
+        "humidity": 0.0,
+        "soilTemp": 0.0,
+        "lux": 0,
+        "rainDetected": false,
+        "pumpState": false,
+        "dryRunAlert": false,
+        "pumpRunSeconds": 0,
+        "estimatedWaterLiters": 0.0
+      },
+      "control": {
+        "mode": "AUTO",
+        "manualPump": false,
+        "threshold": 42,
+        "hysteresis": 5,
+        "forecastRainHold": false,
+        "clearDryRun": false
+      }
+    }
+  }
+}
